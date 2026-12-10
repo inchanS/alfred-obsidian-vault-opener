@@ -21,18 +21,9 @@ https://github.com/inchanS/alfred-obsidian-vault-opener/releases/latest
    (vault 목록에서 화살표 키를 이용하여 이동, 선택할 수도 있습니다.)
 
 
-### 볼트 목록 설정
-![Configure Workflow...](/assets/SCR-20250104-iabx.png)
+### 볼트 목록 자동 연동
+Obsidian의 설정 파일(`~/Library/Application Support/obsidian/obsidian.json`)에서 등록된 볼트 목록을 자동으로 읽어옵니다.  
+별도로 `Configure Workflow...`에서 볼트 목록을 수동 입력할 필요가 없으며, 최근 사용한 볼트 순으로 정렬되어 표시됩니다.
 
-1. 알프레드 워크플로우 설정에서 `Configure Workflow...`를 누른다.
-2. `vault_list`의 값으로 사용중인 vault 이름들을 입력한다.
-
-#### 주의사항
-configure의 vault_list에 사용하는 vault 이름을 입력할 때 주의사항은 다음 2가지입니다.
-1. 쉼표로만 구분할 것
-2. 빈칸을 두지 말것
-
-```
-personal,work,study,familyLog      => O
-personal, work, study, familyLog   => X
-```
+- 대소문자 구분 없이 볼트 이름으로 검색할 수 있습니다.
+- 공백, 한글, 특수문자가 포함된 볼트나 같은 이름의 볼트도 고유 Vault ID를 통해 정확하게 열립니다.
